@@ -159,7 +159,7 @@ header {
 .image {
     height: 500px;
     width: 500px;
-    background-image: url("images/header-bg.png");
+    background-image: url("header-bg.png");
     background-repeat: no-repeat;
     background-size:500px 500px;
     border-radius: 50%;
@@ -283,4 +283,5 @@ header {
     .content p {
         font-size: 14px;
     }
+
 }
